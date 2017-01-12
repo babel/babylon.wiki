@@ -1,6 +1,8 @@
 ## Node Environment Support
 
-Babylon 7 dropped support for Node version `<4.2`. Ensure you have at least version `4.2` installed. We prefer to always use the latest LTS version (currently `6.9.x`) of Node. (#282)
+PR [#282](https://github.com/babel/babylon/issues/282)
+
+Babylon 7 dropped support for Node version `<4.2`. Ensure you have at least version `4.2` installed. We prefer to always use the latest LTS version (currently `6.9.x`) of Node.
 
 ## AST changes
 

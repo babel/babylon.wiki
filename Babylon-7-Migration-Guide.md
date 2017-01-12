@@ -1,8 +1,12 @@
+## Node Environment Support
+
+Babylon 7 dropped support for node version `<4.2`. Ensure you have at least version `4.2` installed. We prefer to always use the latest LTS version (currently `6.9.x`) of node.
+
 ## AST changes
 
 * flow variance TBD
 
 ## Parsing changes
 
-* Trailing commas after a rest-spread are not allowed by spec, and will now throw an error.
-  This has previously not been released as the ESLint rule `comma-dangle` was enforcing exactly the opposite up to version `3.7`. To make babylon 7 work successfully together with ESLint on your codebase, ensure ESLint has been updated to at least `3.8.0`.
+Trailing commas after a rest-spread are not allowed by spec, and will now throw an error.
+> This has previously not been released as the ESLint rule `comma-dangle` was enforcing exactly the opposite up to version `3.7`. To make Babylon 7 work successfully together with ESLint on your codebase, ensure ESLint has been updated to at least `3.8.0`.
